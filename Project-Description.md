@@ -1,4 +1,3 @@
-# Project Description
 Integrating biological knowledge with experimental data is vital for understanding the mechanisms underlying complex diseases and clinical phenotypes. Most genes differentially expressed in association with disease have no currently described disease-associated function in the literature (“ignorome”) [1-2]. The current project aims to leverage existing linked open biomedical resources and software/tools and publicly available high-throughput data repositories to identify and annotate the function of uncharacterized disease-associated genes for a specific disease. This repository documents our efforts to reveal and annotate disease-specific ignoromes.
 
 ## 2017 BioHackathon Use Case
