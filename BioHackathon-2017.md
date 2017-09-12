@@ -16,13 +16,17 @@ Today we met as a group to discuss the proposed project and goals for the hackat
 
 ## Tuesday, September 12th, 2017
 ### Goals:
-  1. Stand up Rocker container
+  1. Stand up Ignorenet Docker container
   2. Fully automate and integrate GEO workflow into R Shiny workflow
   3. Verify PubAnnotation coverage of preeclampsia sample gene list
 The primary goals for today are to get the Rocker container set-up and to completely automate and integrate the R code necessary to run the GEO analysis portion of the workflow into the Shiny workflow. Specific steps needed to complete the second part of today's goals are described below.
 
-Steps to Create Rocker Container:
-  1. Details to come...
+Steps to Create Ignorenet Docker Container:
+ > 1. Install Docker on your machine -- https://www.docker.com/
+ > 1. Next, build the `ignorenet` Docker image using the following command:
+     `docker build -t callahantiff/ignorenet:0.1 .`
+ > 1. Once built, the image can be run using:
+     `docker run --rm -p 3838:3838 --name ignorenet callahantiff/ignorenet:0.1`
 
 Steps to Automate GEO Data Analysis Portion of Workflow:
   1. Create an R Shiny app
