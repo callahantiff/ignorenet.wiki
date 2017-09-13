@@ -39,11 +39,13 @@ Steps to Automate GEO Data Analysis Portion of Workflow:
 #### Unresolved Issues: Need to complete the GEO pipeline, but am having difficulty with identifying a robust way to automate the selection of sample groups due to inconsistencies in the GEO data repository.
 
 ## Wednesday, September 13th, 2017
-### Goals: GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon. 
+### Goals: GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.  
+#### Unresolved Issues:  
 
 
 
 
+<br><br>
 
 ### Things to Change in Code
   1. Add code in dashboard that shows user progress when downloading data.  
