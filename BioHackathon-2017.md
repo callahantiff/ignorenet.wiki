@@ -34,4 +34,9 @@ Steps to Automate GEO Data Analysis Portion of Workflow:
     * Output should be a table that has checkboxes a biologist can use to select GSEs that should be carried forward for downstream analysis  
   3. Verify existing code and outline areas that still need automation
     * Run through each step of pipeline and confirm which figures to use in Shiny app
-    * Check gene annotation across Illumina, Affymetrix, Agilent, NimbleGen, and Applied Biosystems platforms
+    * Check gene annotation across Illumina, Affymetrix, Agilent, NimbleGen, and Applied Biosystems platforms . 
+
+#### Unresolved Issues: Need to complete the GEO pipeline, but am having difficulty with identifying a robust way to automate the selection of sample groups due to inconsistencies in the GEO data repository.
+
+## Wednesday, September 13th, 2017
+### Goals: GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.
