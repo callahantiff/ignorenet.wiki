@@ -51,3 +51,5 @@ Steps to Automate GEO Data Analysis Portion of Workflow:
   1. Add code in dashboard that shows user progress when downloading data.  
   2. Add option to download analyzed data (e.g., differential expression analyses results)
   3. Extend code to analyze raw expression data
+  4. Remove constraints and generalize to examples besides preeclampsia
+  5. add Namespaces for R code
