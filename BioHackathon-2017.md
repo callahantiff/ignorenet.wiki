@@ -40,3 +40,12 @@ Steps to Automate GEO Data Analysis Portion of Workflow:
 
 ## Wednesday, September 13th, 2017
 ### Goals: GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon. 
+
+
+
+
+
+### Things to Change in Code
+  1. Add code in dashboard that shows user progress when downloading data.  
+  2. Add option to download analyzed data (e.g., differential expression analyses results)
+  3. Extend code to analyze raw expression data
