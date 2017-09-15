@@ -1,9 +1,14 @@
 # Project Description
-Integrating biological knowledge with experimental data is vital for understanding the mechanisms underlying complex diseases and clinical phenotypes. Most genes differentially expressed in association with disease have no currently described disease-associated function in the literature (“ignorome”) [1-2]. The current project aims to leverage existing linked open biomedical resources and software/tools and publicly available high-throughput data repositories to identify and annotate the function of uncharacterized disease-associated genes for a specific disease. This repository documents our efforts to reveal and annotate disease-specific ignoromes.
+Integrating biological knowledge with experimental data is vital for understanding the mechanisms underlying complex diseases and clinical phenotypes. Most genes differentially expressed in association with disease have no currently described disease-associated function in the literature (“ignorome”) [1-2]. The current project aims to leverage existing linked open biomedical resources and software/tools and publicly available high-throughput data repositories to identify and annotate the function of uncharacterized disease-associated genes for a specific disease. This repository documents our efforts to reveal and annotate disease-specific ignoromes.  
 
 ## Use Case: 2017 BioHackathon
 
-Preeclampsia affects 3-8% of all pregnancies accounting for 18% of maternal deaths and 40% of fetal mortality [3]. The only existing cure for preeclampsia is placental delivery and preterm birth [4]. Preeclampsia is good candidate for the ignorome because it is a substantial public health burden, has an largely unknown etiology, clear clinical characteristics, is well represented by publicly available data, and has insufficient existing mouse models.
+Preeclampsia affects 3-8% of all pregnancies accounting for 18% of maternal deaths and 40% of fetal mortality [3]. The only existing cure for preeclampsia is placental delivery and preterm birth [4]. Preeclampsia is good candidate for the ignorome because it is a substantial public health burden, has an largely unknown etiology, clear clinical characteristics, is well represented by publicly available data, and has insufficient existing mouse models.  
+
+[2017 BioHackathon Presentation](https://www.dropbox.com/s/coa5ncruk8oz3fw/Callahan_Biohackathon_2017.pdf)
+  
+
+[Application Demo](https://callahantiff.shinyapps.io/ignorenet/) 
 
 ## Collaborators
   * University of Colorado Denver Anschutz Medical Campus
