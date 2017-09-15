@@ -44,9 +44,12 @@ Need to complete the GEO pipeline, but am having difficulty with identifying a r
 
 ## Wednesday, September 13th - Friday, September 15th, 2017
 ### Goals: 
-GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.  
+  1. GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.
+  2. Build PubDictionaries for preeclampsia-disease and -gene concepts for PubAnnotation.  
+  3. Write KaBOB SPARQL queries that can be automated.  
+
 #### Unresolved Issues: 
-The framework for the web application is not yet completely functional - the individual pages work, but the system needs to be hooked up in such a way that the analysis can be run from start to finish. Specific steps that are still needed are described in detail below.  
+The framework for the web application is not yet completely functional - the individual pages work, but the system needs to be hooked up in such a way that the analysis can be run from start to finish. Specific steps that are still needed are described in detail below. 
   
 
 
