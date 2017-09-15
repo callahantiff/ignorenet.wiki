@@ -1,6 +1,6 @@
 This page documents the project progress over the course of the 2017 BioHackathon.  
 
-Group: Tiffany Callahan, Bill Baumgartner, Jin-Dong Kim, Toyofumi Fujiwara . 
+Group: Tiffany Callahan, Adrianne Stefanski, Bill Baumgartner, Jin-Dong Kim, and Toyofumi Fujiwara  
 
 
 ## Monday, September 11th, 2017
