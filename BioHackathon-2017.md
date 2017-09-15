@@ -38,18 +38,22 @@ Steps to Automate GEO Data Analysis Portion of Workflow:
 
 #### Unresolved Issues: Need to complete the GEO pipeline, but am having difficulty with identifying a robust way to automate the selection of sample groups due to inconsistencies in the GEO data repository.
 
-## Wednesday, September 13th, 2017
+## Wednesday, September 13th - Friday, September 15th, 2017
 ### Goals: GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.  
-#### Unresolved Issues:  
+#### Unresolved Issues: The web application is not yet completely functional - the individual pages work, but the system needs to be hooked up in such a way that the analysis can be run from start to finish. Specific steps that are still needed are described in detail below.
 
-
-
-
-<br><br>
-
-### Things to Change in Code
+### To-Do list:
+#### Gene Expression Pipeline
   1. Add code in dashboard that shows user progress when downloading data.  
   2. Add option to download analyzed data (e.g., differential expression analyses results)
-  3. Extend code to analyze raw expression data
-  4. Remove constraints and generalize to examples besides preeclampsia
-  5. add Namespaces for R code
+  3. Extend code to analyze raw expression data - this may not be a reasonable change and it might be better to stick with a tool that is focused on using the normalized data available on GEO.
+  4. Need to test the tool's use for a use case other than preeclampsia.
+  5. Add Namespaces for R code - in general, the code needs to be cleaned up.
+  6. Need a more efficient way to process probe identifiers - currently only keeping those with a valid probe id and gene symbol (submitted to GEO by author). This may not be the most efficient way to annotate GEO data and could result in a large loss of data for the probes that current have no 
+  7. Add code that allows the user to choose their group assignments (this has to be factored into limma contrast /design matrix)
+#### Annotation Pipeline  
+  1. Need to create code to perform both literature- and ontology-based annotation
+  2. Code for KaBOB needs to be updated as well as OWL-NETS for network representation
+  3. Need to flesh out analytics for determining and interpreting the ignorome and decide what types of analyses we want to perform in order to show case that
+#### Evaluation
+  1. Meet with Adrianne to go over hackathon progress and review current results
