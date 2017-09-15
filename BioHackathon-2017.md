@@ -52,8 +52,9 @@ Steps to Automate GEO Data Analysis Portion of Workflow:
   6. Need a more efficient way to process probe identifiers - currently only keeping those with a valid probe id and gene symbol (submitted to GEO by author). This may not be the most efficient way to annotate GEO data and could result in a large loss of data for the probes that current have no 
   7. Add code that allows the user to choose their group assignments (this has to be factored into limma contrast /design matrix)
 #### Annotation Pipeline  
-  1. Need to create code to perform both literature- and ontology-based annotation
-  2. Code for KaBOB needs to be updated as well as OWL-NETS for network representation
-  3. Need to flesh out analytics for determining and interpreting the ignorome and decide what types of analyses we want to perform in order to show case that
+  1. Need to create code to perform both literature- and ontology-based annotation.
+  2. Code for KaBOB needs to be updated as well as OWL-NETS for network representation.
+  3. Need to flesh out analytics for determining and interpreting the ignorome and decide what types of analyses we want to perform in order to show case that.
+  4. Create pipelines to pull data from sources via SPARQL endpoints.
 #### Evaluation
-  1. Meet with Adrianne to go over hackathon progress and review current results
+  1. Meet with Adrianne to go over hackathon progress and review current results.
