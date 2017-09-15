@@ -45,7 +45,11 @@ Need to complete the GEO pipeline, but am having difficulty with identifying a r
 ## Wednesday, September 13th - Friday, September 15th, 2017
 ### Goals: 
   1. GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.
-  2. Build PubDictionaries for preeclampsia-disease and -gene concepts for PubAnnotation.  
+  2. Build PubDictionaries for preeclampsia-disease and -gene concepts for PubAnnotation (updates included below)  
+      * 19,721 abstracts about preeclampsia
+      * New annotation for: preeclampsia references; preeclampsia genes (HGNC); glycogenes
+      * Existing annotation in PubAnnotation: anatomical entities (UBERON); phenotypes (HPO); sentences/syntactic dependency relations
+      * SPARQL query templates to find: cooccurrence in abs/sentences/syntactic paths
   3. Write KaBOB SPARQL queries that can be automated.  
 
 #### Unresolved Issues: 
