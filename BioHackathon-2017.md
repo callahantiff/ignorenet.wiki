@@ -1,4 +1,7 @@
-This page documents the project progress over the course of the BioHackathon. As described below, a goal was set for each day of the hackathon and completed work was documented in detail to include any foreseen short or long-term issues.
+This page documents the project progress over the course of the 2017 BioHackathon.  
+
+Group: Tiffany Callahan, Bill Baumgartner, Jin-Dong Kim, Toyofumi Fujiwara . 
+
 
 ## Monday, September 11th, 2017
 ### Goal: Discuss Hackathon goals, define project scope, and outline project steps
@@ -21,7 +24,7 @@ Today we met as a group to discuss the proposed project and goals for the hackat
   3. Verify PubAnnotation coverage of preeclampsia sample gene list
 The primary goals for today are to get the Rocker container set-up and to completely automate and integrate the R code necessary to run the GEO analysis portion of the workflow into the Shiny workflow. Specific steps needed to complete the second part of today's goals are described below.
 
-Steps to Create Ignorenet Docker Container:
+Steps to Create ignorenet Docker Container:
  > 1. Install Docker on your machine -- https://www.docker.com/
  > 1. Next, build the `ignorenet` Docker image using the following command:
      `docker build -t callahantiff/ignorenet:0.1 .`
@@ -36,13 +39,18 @@ Steps to Automate GEO Data Analysis Portion of Workflow:
     * Run through each step of pipeline and confirm which figures to use in Shiny app
     * Check gene annotation across Illumina, Affymetrix, Agilent, NimbleGen, and Applied Biosystems platforms . 
 
-#### Unresolved Issues: Need to complete the GEO pipeline, but am having difficulty with identifying a robust way to automate the selection of sample groups due to inconsistencies in the GEO data repository.
+#### Unresolved Issues: 
+Need to complete the GEO pipeline, but am having difficulty with identifying a robust way to automate the selection of sample groups due to inconsistencies in the GEO data repository.
 
 ## Wednesday, September 13th - Friday, September 15th, 2017
-### Goals: GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.  
-#### Unresolved Issues: The web application is not yet completely functional - the individual pages work, but the system needs to be hooked up in such a way that the analysis can be run from start to finish. Specific steps that are still needed are described in detail below.
+### Goals: 
+GEO analysis pipeline either needs to be complete or needs to be put on hold to ensure the remaining pipeline steps can be completed prior to the end of the hackathon.  
+#### Unresolved Issues: 
+The framework for the web application is not yet completely functional - the individual pages work, but the system needs to be hooked up in such a way that the analysis can be run from start to finish. Specific steps that are still needed are described in detail below.  
+  
 
-### To-Do list:
+
+## Post-Biohackathon To-Do list:
 #### Gene Expression Pipeline
   1. Add code in dashboard that shows user progress when downloading data.  
   2. Add option to download analyzed data (e.g., differential expression analyses results)
