@@ -5,6 +5,41 @@ The figure below outlines the general analysis steps utilized by the proposed ap
 
 <img src="https://github.com/callahantiff/ignorenet/blob/master/images/approach.png" width="800"> 
 
+
+## Processing Steps  
+  **STEP 1: Identify GEO Studies**
+  * Keyword search: "preeclampsia" + "Human"  (n=68 studies)
+  * Inclusion Criteria:
+    - Gene expression data
+    - Multiple platforms
+    - Placental biopsy (i.e. chorionic villi, basal plate, placenta)
+    - Final differential expressed genes provided or re-analysis possible from provided data
+  * Resulted in 12 studies or 14 comparisons (excluded FGR and IUGR) 
+  
+
+  **STEP 2: Pre-Processing + Differential Expression Analysis**  
+  * Verified data had been normalized and log^2-transformed
+  * Filtered out genes with expression values below the first quantile
+  * Kept significantly differentially expressed genes (p< 0.05)
+    - Resulted in 23,738 genes
+    - Kept all genes that were significant in at least 4 studies (n=3,245 genes). Wanted to have at least 1/3 vote when selecting genes to account for variability in:  
+      * Array platform and year  
+      * Preeclampsia subject disease variability  
+      * Population sampled  
+      * Sampling and processing of tissue and RNA  
+  
+**STEP 3: Identifying the Preeclampsia 'Knowome'**  
+  * PubTator (*IN PROGRESS*)
+    - Keyword search: 'preeclampsia', 'pre-eclampsia'
+    - 22,557 abstracts returned, of which, 7,894 PMIDs with title and abstract  
+  * Malacards + DisGeNET  
+    - 1,138 disease-gene annotations from 643 unique articles for a total of 486 unique genes 
+  * PubAnnotation  
+    - 17,322 of the 23,783 genes from meta-analysis had valid HGNC symbols and Entrez ids
+  
+**STEP 4: **
+
+
 ## Resources: Data, Software, and Tools
 ### SPARQL Endpoints and RDF Code/Repositories
   * PubAnnotation [5]
@@ -14,8 +49,7 @@ The figure below outlines the general analysis steps utilized by the proposed ap
   * Human Variant Database [9]
 
 ### Software and Tools
-  * Colil
-  * PubCases
+  * PubTator
 
 ### Public Data and Repositories
   * NCBI Gene Expression Omnibus
