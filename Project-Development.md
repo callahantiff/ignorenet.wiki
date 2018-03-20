@@ -1,34 +1,32 @@
 # Project Development
-This page provides some of the important details regarding the design and development of the project. It will be periodically updated as the project progresses.  
-
-The figure below outlines the general analysis steps utilized by the proposed approach  
-
-<img src="https://github.com/callahantiff/ignorenet/blob/master/images/approach.png" width="800"> 
+This page provides important details regarding the design and development of the project. It will be periodically updated as the project progresses.  
+<br><br>
+<!-- The figure below outlines the general analysis steps utilized by the proposed approach  
+<img src="https://github.com/callahantiff/ignorenet/blob/master/images/approach.png" width="800"> -->
 
 
 ## Processing Steps  
-  **STEP 1: Identify GEO Studies**
-  * Keyword search: "preeclampsia" + "Human"  (n=68 studies)
+  **STEP 1: Identify GEO Studies** 
+  * Keyword search: "preeclampsia" + "Human" (n=68 studies)
   * Inclusion Criteria:
-    - Gene expression data
-    - Multiple platforms
-    - Placental biopsy (i.e. chorionic villi, basal plate, placenta)
-    - Final differential expressed genes provided or re-analysis possible from provided data
-  * Resulted in 12 studies or 14 comparisons (excluded FGR and IUGR) 
+    * Gene expression data
+    * Multiple platforms
+    * Placental biopsy (i.e. chorionic villi, basal plate, placenta)
+    * Final differential expressed genes provided or re-analysis possible from provided data
+  * Resulted in 12 studies or 14 comparisons (excluded FGR and IUGR)
   
-
   **STEP 2: Pre-Processing + Differential Expression Analysis**  
   * Verified data had been normalized and log^2-transformed
   * Filtered out genes with expression values below the first quantile
   * Kept significantly differentially expressed genes (p< 0.05)
     - Resulted in 23,738 genes
-    - Kept all genes that were significant in at least 4 studies (n=3,245 genes). Wanted to have at least 1/3 vote when selecting genes to account for variability in:  
+    - Kept all genes that were significant in at least 6 studies (n=548 genes). Wanted to have agreement from at least 50% of the comparisons when selecting genes to account for variability in:  
       * Array platform and year  
       * Preeclampsia subject disease variability  
       * Population sampled  
       * Sampling and processing of tissue and RNA  
   
-**STEP 3: Identifying the Preeclampsia 'Knowome'**  
+**STEP 3: Identifying the Preeclampsia-Associated DEGs with Literature Evidence**  
   * PubTator (*IN PROGRESS*)  
     - Data extracted on 10/23/2017
     - Keyword search: 'preeclampsia', 'pre-eclampsia'
@@ -45,18 +43,12 @@ The figure below outlines the general analysis steps utilized by the proposed ap
     - 3,487 disease-gene annotations from 1,692 unique articles for a total of 417 unique genes
   
 **STEP 4: Creating the Ignorome**  
-  * Retrieve HGNC symbols, aliases, and Entrez gene IDs for each of the 3,245 meta-analysis genes  
+  * Retrieve HGNC symbols, aliases, and Entrez gene IDs for each of the 548 meta-analysis genes  
   * . 
   
 **STEP 5: Construct Knowledge Graph**  
   * See XXXX repo for more information  
   * .
-
-**TO DO LIST**  
-  * Generate plots to show the distribution of PMIDs by gene for the knowledge- and gene-driven approaches  
-  * Generate a plot to show the frequency of each gene by study  
-  * Create plot to cluster results
-
 
 ## Resources: Data, Software, and Tools
 ### SPARQL Endpoints and RDF Code/Repositories
