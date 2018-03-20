@@ -1,19 +1,13 @@
 # Project Description
-Integrating biological knowledge with experimental data is vital for understanding the mechanisms underlying complex diseases and clinical phenotypes. Most genes differentially expressed in association with disease have no currently described disease-associated function in the literature (“ignorome”) [1-2]. The current project aims to develop an application for biologists that leverages existing linked open biomedical resources and publicly available high-throughput data repositories to identify and annotate the function of uncharacterized disease-associated genes for a specific disease. This repository documents our efforts to reveal and annotate disease-specific ignoromes.  
+Integrating biological knowledge with experimental data is vital for understanding the mechanisms underlying complex diseases and clinical phenotypes. Most genes differentially expressed in association with disease have no currently described disease-associated function in the literature (“ignorome”) [PMC3921226, PMC4838989]. The current project aims to develop an application for biologists that leverages existing linked open biomedical resources and publicly available high-throughput data repositories to identify and annotate the function of uncharacterized disease-associated genes for a specific disease. This repository documents our efforts to reveal and annotate disease-specific ignoromes.  
 
 ## Use Case: 2017 BioHackathon
 
-Preeclampsia affects 3-8% of all pregnancies accounting for 18% of maternal deaths and 40% of fetal mortality [3]. The only existing cure for preeclampsia is placental delivery and preterm birth [4]. Preeclampsia is good candidate for the ignorome because it is a substantial public health burden, has an largely unknown etiology, clear clinical characteristics, is well represented by publicly available data, and has insufficient existing mouse models.  
+Preeclampsia is a leading cause of maternal and fetal morbidity and mortality. Currently, there is no cure for preeclampsia except delivery of the placenta, which is central to preeclampsia pathogenesis. Transcriptional profiling of human placenta from pregnancies complicated by preeclampsia and control has been extensively performed to identify differentially expressed genes (DEGs). DEGs are identified using unbiased assays, however the decisions to investigate DEGs experimentally are biased by many factors (e.g., investigator interests, available reagents, knowledge of gene function) causing many DEGs to remain uninvestigated. To address this shortcoming, we utilized existing linked open biomedical resources and publicly available high-throughput transcriptional profiling data to identify and annotate the function of currently uninvestigated preeclampsia-associated DEGs. Using the keyword “preeclampsia”, we identified and reviewed 68 publicly available human gene expression experiments deposited in the Gene Expression Omnibus. Meta-analysis of the 12 experiments meeting our inclusion criteria generated a list of 548 DEGs. We annotated these genes using a knowledge graph constructed with Semantic Web Technologies that contained several Open Biomedical Ontologies and publicly available datasets. The relative complement of the annotation-derived and meta-analysis derived genes were identified as the uninvestigated preeclampsia-associated genes. Experimentally investigated DEGs were then identified from published literature based on semantic and syntactic annotations to PubMed abstracts by PubTator and PubAnnotation. 
 
 ## Project Updates!
 [2017 BioHackathon Presentation](https://www.dropbox.com/s/coa5ncruk8oz3fw/Callahan_Biohackathon_2017.pdf)  
 
 [Application Demo](https://callahantiff.shinyapps.io/ignorenet/)  
 
-[Abstract](https://www.dropbox.com/s/tiaj17nd7j4tzy8/Callahan_Rocky2017_Abstract.pdf?dl=0) describing preliminary results was accepted to the 15th Annual Rocky Mountain Bioinformatics Conference in Aspen, CO.  
-
-### References
-  1. Pandey AK et al. PLoS One. 2014:PMC3921226 
-  2. Riba et al. Sci Rep. 2016:PMC4838989 
-  3. Anderson et al. Placenta. 2012:PMID22197626 
-  4. [Preeclampsia Foundation](https://www.preeclampsia.org/)
+**December, 2017** Preliminary results were presented at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2017) in Aspen, CO.  
