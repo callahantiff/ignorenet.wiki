@@ -27,7 +27,7 @@ This page provides important details regarding the design and development of the
       * Sampling and processing of tissue and RNA  
   
 **STEP 3: Identifying the Preeclampsia-Associated DEGs with Literature Evidence**  
-  * PubTator (*IN PROGRESS*)  
+  * PubTator (Literature-Driven) 
     - Data extracted on 10/23/2017
     - Keyword search: 'preeclampsia', 'pre-eclampsia'
     - 22,557 abstracts returned, of which, 7,894 PMIDs with title and abstract  
