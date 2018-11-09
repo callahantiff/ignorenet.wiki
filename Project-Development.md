@@ -43,12 +43,8 @@ This page provides important details regarding the design and development of the
     - 3,487 disease-gene annotations from 1,692 unique articles for a total of 417 unique genes
   
 **STEP 4: Creating the Ignorome**  
-  * Retrieve HGNC symbols, aliases, and Entrez gene IDs for each of the 548 meta-analysis genes  
-  * . 
   
 **STEP 5: Construct Knowledge Graph**  
-  * See XXXX repo for more information  
-  * .
 
 <!--
 ## Resources: Data, Software, and Tools
